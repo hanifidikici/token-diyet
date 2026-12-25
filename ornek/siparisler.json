@@ -1,0 +1,1406 @@
+{
+  "sayfa": 1,
+  "toplam": 100,
+  "siparisler": [
+    {
+      "siparis_id": 10400,
+      "musteri": {
+        "ad": "Elif Kaya",
+        "sehir": "Bursa",
+        "telefon": null
+      },
+      "tutar": 2761.85,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-18T09:23:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10401,
+      "musteri": {
+        "ad": "Zeynep Yılmaz",
+        "sehir": "Adana",
+        "telefon": null
+      },
+      "tutar": 964.56,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-14T14:04:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10402,
+      "musteri": {
+        "ad": "Mehmet Yılmaz",
+        "sehir": "Adana",
+        "telefon": null
+      },
+      "tutar": 1829.02,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-04T11:40:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10403,
+      "musteri": {
+        "ad": "Emre Çelik",
+        "sehir": "İstanbul",
+        "telefon": null
+      },
+      "tutar": 2457.66,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-02T11:02:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10404,
+      "musteri": {
+        "ad": "Zeynep Kaya",
+        "sehir": "İzmir",
+        "telefon": null
+      },
+      "tutar": 1806.85,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-04T17:19:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10405,
+      "musteri": {
+        "ad": "Zeynep Kaya",
+        "sehir": "İstanbul",
+        "telefon": null
+      },
+      "tutar": 2476.19,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-07T13:06:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10406,
+      "musteri": {
+        "ad": "Zeynep Yılmaz",
+        "sehir": "Adana",
+        "telefon": null
+      },
+      "tutar": 325.56,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-16T18:34:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10407,
+      "musteri": {
+        "ad": "Can Demir",
+        "sehir": "Bursa",
+        "telefon": null
+      },
+      "tutar": 2492.51,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-12T12:15:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10408,
+      "musteri": {
+        "ad": "Mehmet Kaya",
+        "sehir": "İstanbul",
+        "telefon": null
+      },
+      "tutar": 2446.63,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-16T22:21:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10409,
+      "musteri": {
+        "ad": "Emre Şahin",
+        "sehir": "İzmir",
+        "telefon": null
+      },
+      "tutar": 2588.91,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-04T16:26:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10410,
+      "musteri": {
+        "ad": "Mehmet Demir",
+        "sehir": "Ankara",
+        "telefon": null
+      },
+      "tutar": 3925.07,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-02T18:04:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10411,
+      "musteri": {
+        "ad": "Zeynep Çelik",
+        "sehir": "Trabzon",
+        "telefon": null
+      },
+      "tutar": 3686.97,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-11T19:22:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10412,
+      "musteri": {
+        "ad": "Zeynep Şahin",
+        "sehir": "Adana",
+        "telefon": null
+      },
+      "tutar": 3363.19,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-03T12:30:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10413,
+      "musteri": {
+        "ad": "Emre Yılmaz",
+        "sehir": "İstanbul",
+        "telefon": null
+      },
+      "tutar": 3092.38,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-21T17:43:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10414,
+      "musteri": {
+        "ad": "Can Demir",
+        "sehir": "Konya",
+        "telefon": null
+      },
+      "tutar": 1669.46,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-12T08:29:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10415,
+      "musteri": {
+        "ad": "Elif Kaya",
+        "sehir": "Adana",
+        "telefon": null
+      },
+      "tutar": 562.43,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-07T20:18:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10416,
+      "musteri": {
+        "ad": "Mehmet Kaya",
+        "sehir": "Bursa",
+        "telefon": null
+      },
+      "tutar": 1690.71,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-03T10:28:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10417,
+      "musteri": {
+        "ad": "Can Çelik",
+        "sehir": "İzmir",
+        "telefon": null
+      },
+      "tutar": 3719.54,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-18T12:45:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10418,
+      "musteri": {
+        "ad": "Can Demir",
+        "sehir": "Konya",
+        "telefon": null
+      },
+      "tutar": 3722.87,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-05T09:11:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10419,
+      "musteri": {
+        "ad": "Mehmet Kaya",
+        "sehir": "Konya",
+        "telefon": null
+      },
+      "tutar": 1041.34,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-19T10:16:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10420,
+      "musteri": {
+        "ad": "Elif Yılmaz",
+        "sehir": "Ankara",
+        "telefon": null
+      },
+      "tutar": 1806.06,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-20T17:20:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10421,
+      "musteri": {
+        "ad": "Mehmet Çelik",
+        "sehir": "Adana",
+        "telefon": null
+      },
+      "tutar": 2778.46,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-02T15:57:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10422,
+      "musteri": {
+        "ad": "Emre Çelik",
+        "sehir": "Bursa",
+        "telefon": null
+      },
+      "tutar": 1720.05,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-04T15:40:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10423,
+      "musteri": {
+        "ad": "Can Yılmaz",
+        "sehir": "Ankara",
+        "telefon": null
+      },
+      "tutar": 357.47,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-15T10:07:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10424,
+      "musteri": {
+        "ad": "Elif Çelik",
+        "sehir": "İstanbul",
+        "telefon": null
+      },
+      "tutar": 501.8,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-05T16:06:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10425,
+      "musteri": {
+        "ad": "Elif Çelik",
+        "sehir": "İstanbul",
+        "telefon": null
+      },
+      "tutar": 369.7,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-20T14:09:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10426,
+      "musteri": {
+        "ad": "Emre Demir",
+        "sehir": "İzmir",
+        "telefon": null
+      },
+      "tutar": 2561.39,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-04T09:54:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10427,
+      "musteri": {
+        "ad": "Can Şahin",
+        "sehir": "Bursa",
+        "telefon": null
+      },
+      "tutar": 2073.4,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-05T09:47:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10428,
+      "musteri": {
+        "ad": "Elif Demir",
+        "sehir": "Bursa",
+        "telefon": null
+      },
+      "tutar": 3494.88,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-17T08:13:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10429,
+      "musteri": {
+        "ad": "Zeynep Demir",
+        "sehir": "Ankara",
+        "telefon": null
+      },
+      "tutar": 2923.08,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-17T12:41:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10430,
+      "musteri": {
+        "ad": "Ayşe Demir",
+        "sehir": "Adana",
+        "telefon": null
+      },
+      "tutar": 1590.8,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-12T20:14:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10431,
+      "musteri": {
+        "ad": "Zeynep Çelik",
+        "sehir": "Trabzon",
+        "telefon": null
+      },
+      "tutar": 2151.11,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-08T17:51:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10432,
+      "musteri": {
+        "ad": "Mehmet Kaya",
+        "sehir": "Trabzon",
+        "telefon": null
+      },
+      "tutar": 1730.82,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-07T16:31:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10433,
+      "musteri": {
+        "ad": "Elif Yılmaz",
+        "sehir": "İstanbul",
+        "telefon": null
+      },
+      "tutar": 3335.27,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-09T11:44:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10434,
+      "musteri": {
+        "ad": "Zeynep Demir",
+        "sehir": "Bursa",
+        "telefon": null
+      },
+      "tutar": 3411.29,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-12T13:05:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10435,
+      "musteri": {
+        "ad": "Mehmet Yılmaz",
+        "sehir": "Ankara",
+        "telefon": null
+      },
+      "tutar": 2016.73,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-07T15:39:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10436,
+      "musteri": {
+        "ad": "Zeynep Yılmaz",
+        "sehir": "Bursa",
+        "telefon": null
+      },
+      "tutar": 3825.9,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-21T09:53:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10437,
+      "musteri": {
+        "ad": "Emre Yılmaz",
+        "sehir": "Bursa",
+        "telefon": null
+      },
+      "tutar": 3303.09,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-16T22:11:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10438,
+      "musteri": {
+        "ad": "Can Demir",
+        "sehir": "İstanbul",
+        "telefon": null
+      },
+      "tutar": 3379.39,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-13T15:25:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10439,
+      "musteri": {
+        "ad": "Emre Yılmaz",
+        "sehir": "Konya",
+        "telefon": null
+      },
+      "tutar": 734.49,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-01T10:37:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10440,
+      "musteri": {
+        "ad": "Can Kaya",
+        "sehir": "Adana",
+        "telefon": null
+      },
+      "tutar": 3485.22,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-22T22:22:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10441,
+      "musteri": {
+        "ad": "Mehmet Çelik",
+        "sehir": "Adana",
+        "telefon": null
+      },
+      "tutar": 619.65,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-24T18:06:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10442,
+      "musteri": {
+        "ad": "Zeynep Kaya",
+        "sehir": "Bursa",
+        "telefon": null
+      },
+      "tutar": 4144.58,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-07T08:16:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10443,
+      "musteri": {
+        "ad": "Mehmet Demir",
+        "sehir": "Adana",
+        "telefon": null
+      },
+      "tutar": 1071.02,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-11T12:34:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10444,
+      "musteri": {
+        "ad": "Can Kaya",
+        "sehir": "İstanbul",
+        "telefon": null
+      },
+      "tutar": 3829.27,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-15T18:37:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10445,
+      "musteri": {
+        "ad": "Zeynep Şahin",
+        "sehir": "Trabzon",
+        "telefon": null
+      },
+      "tutar": 3861.01,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-05T16:09:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10446,
+      "musteri": {
+        "ad": "Zeynep Çelik",
+        "sehir": "İstanbul",
+        "telefon": null
+      },
+      "tutar": 3675.96,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-20T08:49:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10447,
+      "musteri": {
+        "ad": "Mehmet Kaya",
+        "sehir": "Ankara",
+        "telefon": null
+      },
+      "tutar": 2030.79,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-04T16:03:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10448,
+      "musteri": {
+        "ad": "Elif Çelik",
+        "sehir": "Adana",
+        "telefon": null
+      },
+      "tutar": 2368.42,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-18T08:15:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10449,
+      "musteri": {
+        "ad": "Mehmet Demir",
+        "sehir": "İstanbul",
+        "telefon": null
+      },
+      "tutar": 3261.72,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-15T16:01:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10450,
+      "musteri": {
+        "ad": "Ayşe Şahin",
+        "sehir": "İzmir",
+        "telefon": null
+      },
+      "tutar": 2603.61,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-20T16:12:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10451,
+      "musteri": {
+        "ad": "Emre Demir",
+        "sehir": "Bursa",
+        "telefon": null
+      },
+      "tutar": 2173.6,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-17T11:44:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10452,
+      "musteri": {
+        "ad": "Zeynep Demir",
+        "sehir": "Adana",
+        "telefon": null
+      },
+      "tutar": 3758.15,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-15T10:26:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10453,
+      "musteri": {
+        "ad": "Ayşe Şahin",
+        "sehir": "Bursa",
+        "telefon": null
+      },
+      "tutar": 1381.84,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-08T14:04:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10454,
+      "musteri": {
+        "ad": "Mehmet Demir",
+        "sehir": "Trabzon",
+        "telefon": null
+      },
+      "tutar": 584.08,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-23T18:42:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10455,
+      "musteri": {
+        "ad": "Elif Kaya",
+        "sehir": "İzmir",
+        "telefon": null
+      },
+      "tutar": 3717.27,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-08T19:06:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10456,
+      "musteri": {
+        "ad": "Can Şahin",
+        "sehir": "Ankara",
+        "telefon": null
+      },
+      "tutar": 4158.27,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-06T19:27:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10457,
+      "musteri": {
+        "ad": "Zeynep Şahin",
+        "sehir": "İzmir",
+        "telefon": null
+      },
+      "tutar": 1815.66,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-11T09:46:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10458,
+      "musteri": {
+        "ad": "Elif Yılmaz",
+        "sehir": "İzmir",
+        "telefon": null
+      },
+      "tutar": 2362.69,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-23T08:24:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10459,
+      "musteri": {
+        "ad": "Elif Çelik",
+        "sehir": "Adana",
+        "telefon": null
+      },
+      "tutar": 1297.27,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-04T22:50:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10460,
+      "musteri": {
+        "ad": "Mehmet Yılmaz",
+        "sehir": "İstanbul",
+        "telefon": null
+      },
+      "tutar": 1174.12,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-06T12:48:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10461,
+      "musteri": {
+        "ad": "Mehmet Şahin",
+        "sehir": "Trabzon",
+        "telefon": null
+      },
+      "tutar": 3835.02,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-13T10:34:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10462,
+      "musteri": {
+        "ad": "Zeynep Çelik",
+        "sehir": "Bursa",
+        "telefon": null
+      },
+      "tutar": 2965.72,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-09T08:51:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10463,
+      "musteri": {
+        "ad": "Emre Kaya",
+        "sehir": "Bursa",
+        "telefon": null
+      },
+      "tutar": 3768.58,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-01T18:05:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10464,
+      "musteri": {
+        "ad": "Elif Yılmaz",
+        "sehir": "Adana",
+        "telefon": null
+      },
+      "tutar": 3607.66,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-09T21:07:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10465,
+      "musteri": {
+        "ad": "Can Yılmaz",
+        "sehir": "İzmir",
+        "telefon": null
+      },
+      "tutar": 4176.54,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-09T17:08:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10466,
+      "musteri": {
+        "ad": "Ayşe Çelik",
+        "sehir": "Konya",
+        "telefon": null
+      },
+      "tutar": 1062.36,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-06T12:03:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10467,
+      "musteri": {
+        "ad": "Mehmet Kaya",
+        "sehir": "İzmir",
+        "telefon": null
+      },
+      "tutar": 2670.12,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-07T12:28:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10468,
+      "musteri": {
+        "ad": "Zeynep Kaya",
+        "sehir": "İzmir",
+        "telefon": null
+      },
+      "tutar": 1509.64,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-09T08:00:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10469,
+      "musteri": {
+        "ad": "Ayşe Çelik",
+        "sehir": "Adana",
+        "telefon": null
+      },
+      "tutar": 4109.57,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-16T11:59:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10470,
+      "musteri": {
+        "ad": "Can Yılmaz",
+        "sehir": "Konya",
+        "telefon": null
+      },
+      "tutar": 3453.95,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-22T15:34:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10471,
+      "musteri": {
+        "ad": "Can Çelik",
+        "sehir": "İzmir",
+        "telefon": null
+      },
+      "tutar": 2913.5,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-11T11:53:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10472,
+      "musteri": {
+        "ad": "Emre Kaya",
+        "sehir": "Bursa",
+        "telefon": null
+      },
+      "tutar": 4156.48,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-05T08:04:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10473,
+      "musteri": {
+        "ad": "Emre Demir",
+        "sehir": "Bursa",
+        "telefon": null
+      },
+      "tutar": 752.58,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-22T21:24:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10474,
+      "musteri": {
+        "ad": "Zeynep Demir",
+        "sehir": "Adana",
+        "telefon": null
+      },
+      "tutar": 1077.92,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-02T15:11:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10475,
+      "musteri": {
+        "ad": "Mehmet Demir",
+        "sehir": "Bursa",
+        "telefon": null
+      },
+      "tutar": 94.93,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-11T16:20:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10476,
+      "musteri": {
+        "ad": "Mehmet Yılmaz",
+        "sehir": "İzmir",
+        "telefon": null
+      },
+      "tutar": 977.61,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-01T13:24:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10477,
+      "musteri": {
+        "ad": "Ayşe Şahin",
+        "sehir": "İzmir",
+        "telefon": null
+      },
+      "tutar": 2151.39,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-08T16:49:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10478,
+      "musteri": {
+        "ad": "Ayşe Yılmaz",
+        "sehir": "İzmir",
+        "telefon": null
+      },
+      "tutar": 3446.22,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-13T17:02:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10479,
+      "musteri": {
+        "ad": "Can Yılmaz",
+        "sehir": "İzmir",
+        "telefon": null
+      },
+      "tutar": 1333.49,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-03T17:33:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10480,
+      "musteri": {
+        "ad": "Mehmet Çelik",
+        "sehir": "Bursa",
+        "telefon": null
+      },
+      "tutar": 3228.96,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-16T10:18:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10481,
+      "musteri": {
+        "ad": "Emre Çelik",
+        "sehir": "Konya",
+        "telefon": null
+      },
+      "tutar": 676.38,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-17T18:27:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10482,
+      "musteri": {
+        "ad": "Emre Çelik",
+        "sehir": "Ankara",
+        "telefon": null
+      },
+      "tutar": 3828.74,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-19T21:52:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10483,
+      "musteri": {
+        "ad": "Ayşe Çelik",
+        "sehir": "Trabzon",
+        "telefon": null
+      },
+      "tutar": 3758.46,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-23T18:14:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10484,
+      "musteri": {
+        "ad": "Ayşe Yılmaz",
+        "sehir": "İstanbul",
+        "telefon": null
+      },
+      "tutar": 628.34,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-04T14:53:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10485,
+      "musteri": {
+        "ad": "Can Çelik",
+        "sehir": "İstanbul",
+        "telefon": null
+      },
+      "tutar": 2666.4,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-18T18:15:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10486,
+      "musteri": {
+        "ad": "Can Demir",
+        "sehir": "İstanbul",
+        "telefon": null
+      },
+      "tutar": 1962.63,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-24T22:32:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10487,
+      "musteri": {
+        "ad": "Zeynep Yılmaz",
+        "sehir": "Konya",
+        "telefon": null
+      },
+      "tutar": 2247.08,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-24T15:16:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10488,
+      "musteri": {
+        "ad": "Ayşe Demir",
+        "sehir": "Ankara",
+        "telefon": null
+      },
+      "tutar": 3084.86,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-08T19:41:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10489,
+      "musteri": {
+        "ad": "Can Şahin",
+        "sehir": "Trabzon",
+        "telefon": null
+      },
+      "tutar": 1656.15,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-22T12:49:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10490,
+      "musteri": {
+        "ad": "Ayşe Çelik",
+        "sehir": "Konya",
+        "telefon": null
+      },
+      "tutar": 2728.18,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-20T10:21:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10491,
+      "musteri": {
+        "ad": "Elif Demir",
+        "sehir": "Adana",
+        "telefon": null
+      },
+      "tutar": 2419.18,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-16T08:31:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10492,
+      "musteri": {
+        "ad": "Elif Yılmaz",
+        "sehir": "Konya",
+        "telefon": null
+      },
+      "tutar": 976.9,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-10T19:33:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10493,
+      "musteri": {
+        "ad": "Elif Şahin",
+        "sehir": "Bursa",
+        "telefon": null
+      },
+      "tutar": 2001.32,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-18T11:19:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10494,
+      "musteri": {
+        "ad": "Ayşe Şahin",
+        "sehir": "İstanbul",
+        "telefon": null
+      },
+      "tutar": 1273.11,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-17T15:17:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10495,
+      "musteri": {
+        "ad": "Can Kaya",
+        "sehir": "Ankara",
+        "telefon": null
+      },
+      "tutar": 387.41,
+      "para_birimi": "TRY",
+      "durum": "kargoda",
+      "kupon": null,
+      "olusturma": "2026-12-05T19:33:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10496,
+      "musteri": {
+        "ad": "Elif Demir",
+        "sehir": "Ankara",
+        "telefon": null
+      },
+      "tutar": 2565.87,
+      "para_birimi": "TRY",
+      "durum": "hazırlanıyor",
+      "kupon": null,
+      "olusturma": "2026-12-17T12:56:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10497,
+      "musteri": {
+        "ad": "Ayşe Demir",
+        "sehir": "Ankara",
+        "telefon": null
+      },
+      "tutar": 2131.3,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-13T08:10:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10498,
+      "musteri": {
+        "ad": "Ayşe Şahin",
+        "sehir": "Konya",
+        "telefon": null
+      },
+      "tutar": 1937.13,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-24T10:26:00Z",
+      "notlar": []
+    },
+    {
+      "siparis_id": 10499,
+      "musteri": {
+        "ad": "Elif Şahin",
+        "sehir": "İzmir",
+        "telefon": null
+      },
+      "tutar": 578.15,
+      "para_birimi": "TRY",
+      "durum": "teslim",
+      "kupon": null,
+      "olusturma": "2026-12-01T13:48:00Z",
+      "notlar": []
+    }
+  ]
+}
